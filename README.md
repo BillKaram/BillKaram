@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 -->-> Undergraduate Student of Applied Informatics - Computer Science & technology in University of Macedonia
 -> Interested in Web Development | AI | Cybersecurity
 
---> Currently working on an app that organizes your schedule, like a Virtual full-time Assistant  
+--> Currently learning and exploring programming languages and tools
